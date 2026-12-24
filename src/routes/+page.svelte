@@ -76,7 +76,7 @@
 														href="{proj.link}"
 														target="_blank"
 														rel="noopener"
-														class="group ease-fluid -mx-3 flex items-baseline gap-4 rounded-lg px-3 py-3 transition-colors duration-700 hover:bg-secondary focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none active:scale-[0.98]"
+														class="group -mx-3 flex items-baseline gap-4 rounded-lg px-3 py-3 transition-colors duration-150 ease-out hover:bg-secondary focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none active:scale-[0.98]"
 													>
 														<span class="font-semibold">{proj.name}</span>
 														<span class="truncate text-sm text-muted-foreground">
@@ -85,7 +85,7 @@
 														<svg
 															width="1em"
 															height="1em"
-															class="ml-auto size-4 shrink-0 self-center text-muted-foreground group-hover:text-foreground"
+															class="ml-auto size-4 shrink-0 self-center text-muted-foreground transition-colors duration-150 group-hover:text-foreground"
 															data-icon="ph:arrow-up-right"
 														>
 															<symbol id="ai:ph:arrow-up-right" viewBox="0 0 256 256">
